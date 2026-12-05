@@ -1,5 +1,5 @@
 {
- "gerado_por": "laudos-app ferramentas/extrair_catalogo.mjs, a partir da marcação da v6.24 com as caixas da NR montadas",
+ "gerado_por": "laudos-app ferramentas/extrair_catalogo.mjs, a partir da marcação do núcleo (src/miolo/nucleo/marcacao.js) com as caixas da NR montadas",
  "ids": [
   "anexoInput",
   "atividades_texto",
